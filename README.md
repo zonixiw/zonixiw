@@ -76,9 +76,3 @@ Meu objetivo é me tornar desenvolvedor Full Stack, com foco em desenvolvimento 
 Utilizo este GitHub para documentar meus estudos, compartilhar projetos pessoais e acompanhar minha evolução profissional na área de tecnologia.
 
 ---
-
-<div align="center">
-
-**Building my future, one commit at a time.**
-
-</div>
